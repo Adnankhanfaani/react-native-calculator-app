@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import {
   LayoutAnimation,
-  NativeModules // Native sound trigger ke liye
+  NativeModules // Trigger native system sound effects
   ,
   Platform,
   ScrollView,
@@ -13,7 +13,7 @@ import {
   View
 } from 'react-native';
 
-// Android par Layout Animations enable karne ke liye
+// Enable LayoutAnimations for Android devices
 if (Platform.OS === 'android' && UIManager.setLayoutAnimationEnabledExperimental) {
   UIManager.setLayoutAnimationEnabledExperimental(true);
 }
